@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logistiker – viele Facetten</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning page for a Year-10 class, clear and practical
+   IDEA a warehouse floor plan with hi-vis yellow, hazard stripes and stencil-like signage
+   PICTURE the value chain M2 as a clickable floor plan: stations, spans, disposal band, data line
+   COLOUR white ground, hi-vis yellow field, near-black ink, signal orange accent, container teal support
+   TYPE Big Shoulders Display (signage) + Barlow
+   LAYOUT title band, full-width chain under it, detail card below; phone: stations in two columns */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#15171a,#f0eee8);--mute:light-dark(#4d535b,#b4b8bd);--y:#ffd23f;--yd:light-dark(#fff3c4,#3a3216);--acc:light-dark(#d9480f,#ff7a45);--tl:light-dark(#0f766e,#4fd1c5);--tlbg:light-dark(#e3f4f2,#12302d);--line:light-dark(#d9dbde,#33373c);--panel:light-dark(#f6f6f4,#1b1e21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,64px);font-weight:800;margin-bottom:14px}
+h2{font-size:clamp(32px,4vw,46px);font-weight:800;margin-bottom:10px}
+h3{font-size:24px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--tl)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:19px;color:var(--mute);max-width:62ch}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+nav .row{display:flex;gap:4px;overflow-x:auto;padding:6px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;color:var(--bg);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:4px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:color-mix(in srgb,var(--bg) 18%,transparent);outline:none}
+header.band{background:var(--y);color:#15171a;position:relative}
+header.band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:repeating-linear-gradient(-45deg,#15171a 0 14px,var(--y) 14px 28px)}
+header .lead{color:#33373c}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:end}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kpi{background:#15171a;color:var(--y);padding:12px;border-radius:4px}
+.kpi b{display:block;font:800 34px/1 "Big Shoulders Display",sans-serif}
+.kpi span{font-size:14px;color:#f0eee8}
+/* Floor plan */
+.plan{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:22px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+button{font:inherit;cursor:pointer}
+.tab{min-height:44px;padding:8px 14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:999px;font-weight:600;font-size:16px}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tab:focus-visible,.btn:focus-visible,.opt:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.spans{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;gap:10px;margin-bottom:8px}
+.span{grid-column:span 1;text-align:center;font-weight:700;font-size:14px;padding:6px;border-radius:4px;background:var(--line);color:var(--mute);transition:background .25s,color .25s}
+.span.on{background:var(--acc);color:#fff}
+.data{position:relative;height:30px;margin:0 0 8px;border:2px dashed var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:var(--mute);transition:all .25s}
+.data.on{border-color:var(--tl);color:var(--tl);background:var(--tlbg)}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;position:relative}
+.st{position:relative;background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:12px 8px 10px;text-align:center;transition:border-color .25s,transform .25s,background .25s}
+.st svg{width:100%;max-width:88px;height:64px;display:block;margin:0 auto 6px}
+.st b{display:block;font-size:15px;line-height:1.2}
+.st.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,var(--bg));transform:translateY(-3px)}
+.st:not(:last-child)::after{content:"";position:absolute;right:-10px;top:50%;width:10px;height:3px;background:var(--ink)}
+.track{height:10px;margin:10px 0;border-radius:5px;background:repeating-linear-gradient(90deg,var(--line) 0 18px,transparent 18px 26px);position:relative}
+.pallet{position:absolute;top:-9px;width:34px;height:26px;left:0;animation:move 9s linear infinite}
+@keyframes move{from{left:0}to{left:calc(100% - 34px)}}
+@media(prefers-reduced-motion:reduce){.pallet{animation:none;left:45%}}
+.waste{border-radius:4px;padding:8px;text-align:center;font-weight:600;font-size:15px;background:var(--line);color:var(--mute);transition:all .25s}
+.waste.on{background:var(--tl);color:#fff}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px;border-top:4px solid var(--ink);padding-top:16px}
+.detail h3{margin-bottom:8px}
+.quote{font-size:18px;border-left:4px solid var(--y);padding-left:12px;margin:0 0 10px}
+ul{margin:0;padding-left:1.1em}li{margin-bottom:4px}
+.tag{display:inline-block;font-size:14px;font-weight:600;background:var(--yd);border-radius:3px;padding:2px 8px;margin:0 6px 6px 0}
+.small{font-size:14px;color:var(--mute)}
+/* Quiz */
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.q{border:1px solid var(--line);border-radius:6px;padding:14px;background:var(--panel)}
+.q p{font-size:17px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{min-height:40px;padding:6px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:4px;font-size:15px}
+.opt.ok{background:var(--tl);border-color:var(--tl);color:#fff}
+.opt.no{background:var(--acc);border-color:var(--acc);color:#fff}
+.score{font:800 40px/1 "Big Shoulders Display",sans-serif}
+.bar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:6px 0 18px}
+.btn{min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:4px;font-weight:700;font-size:16px}
+.btn.ghost{background:transparent;color:var(--ink)}
+/* Skills */
+.skill{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px}
+.sl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 2.2em;gap:10px;align-items:center;margin-bottom:8px}
+.sl label{font-weight:600;font-size:16px}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+.res{border:1px solid var(--line);border-radius:6px;padding:16px;background:var(--panel)}
+.rrow{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3em;gap:10px;align-items:center;margin-bottom:8px;font-size:16px}
+.rbar{height:16px;border-radius:3px;background:var(--line);overflow:hidden}
+.rbar i{display:block;height:100%;background:var(--y);border-right:3px solid #15171a;transition:width .3s}
+.rrow:first-child .rbar i{background:var(--acc);border-color:var(--acc)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* Info flow */
+.lanes{display:grid;gap:10px}
+.lane{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.lane>div{border-radius:4px;padding:10px 12px}
+.who{background:var(--ink);color:var(--bg);font-weight:700}
+.ware{background:var(--yd)}
+.info{background:var(--tlbg);border:2px solid var(--tl);transition:all .3s}
+.lanes.off .info{background:var(--panel);border:2px dashed var(--acc);color:var(--acc)}
+.lhead{font-weight:700;font-size:14px;color:var(--mute)}
+/* Ausbildung cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.card{border:1px solid var(--line);border-top:8px solid var(--y);border-radius:6px;padding:16px;background:var(--bg)}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+/* Study compare */
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.prog{border:2px solid var(--line);border-radius:6px;padding:14px;background:var(--bg);display:flex;flex-direction:column;gap:6px}
+.prog.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.prog h3{font-size:22px}
+.prog .uni{font-weight:600;color:var(--mute);font-size:15px}
+.mix{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:6px 8px;align-items:center;font-size:14px;margin:4px 0}
+.mix .rbar{height:12px}
+.pick{display:flex;align-items:center;gap:8px;font-weight:600;min-height:44px;margin-top:auto}
+.pick input{width:22px;height:22px;accent-color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:700;background:var(--panel)}
+thead th{background:var(--ink);color:var(--bg);font-family:"Big Shoulders Display",sans-serif;font-size:20px}
+.empty{padding:16px;border:2px dashed var(--line);border-radius:6px;color:var(--mute)}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.path{background:var(--yd);border-radius:6px;padding:14px}
+/* Tasks */
+.task{border-left:6px solid var(--ink);padding:10px 14px;margin-bottom:12px;background:var(--panel);border-radius:0 6px 6px 0}
+.lvl{font-weight:700;color:var(--acc)}
+details{margin-top:8px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer{background:var(--ink);color:var(--bg)}
+footer a{color:var(--y)}
+footer li{font-size:15px}
+@media(max-width:900px){.detail{grid-template-columns:1fr 1fr}.detail>div:last-child{grid-column:1/-1}.skill{grid-template-columns:1fr}.paths{grid-template-columns:1fr}}
+@media(max-width:700px){.hgrid{grid-template-columns:1fr}.qgrid{grid-template-columns:1fr}.lane{grid-template-columns:1fr 1fr}.lane .who{grid-column:1/-1}}
+@media(max-width:600px){.chain{grid-template-columns:1fr 1fr}.st:not(:last-child)::after{display:none}.spans{grid-template-columns:1fr 1fr 1fr}.spans .gap{display:none}.track{display:none}.detail{grid-template-columns:1fr}.sl{grid-template-columns:minmax(0,1fr) 2.2em}.sl label{grid-column:1/-1}.rrow{grid-template-columns:minmax(0,1fr) 3em}.rrow .rbar{grid-column:1/-1;order:3}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:2px solid var(--line)}.stack td,.stack th{border:0;padding:3px 0}.stack td::before{content:attr(data-l) ": ";font-weight:700}}
+</style>
+</head>
+<body>
+<nav aria-label="Abschnitte"><div class="row">
+<a href="#bereiche">Teilbereiche</a><a href="#wer">Wer spricht hier?</a><a href="#anforderungen">Anforderungen</a><a href="#info">Waren- &amp; Infofluss</a><a href="#ausbildung">Ausbildung</a><a href="#studium">Studium vergleichen</a><a href="#aufgaben">Aufgaben</a>
+</div></nav>
+
+<header class="band" id="top"><div class="wrap">
+<div class="hgrid">
+<div>
+<h1>Logistiker – ein Beruf mit vielen Facetten</h1>
+<p class="lead">Logistik sorgt dafür, dass das richtige Gut in der richtigen Menge zur richtigen Zeit am richtigen Ort ist. Klick dich durch die Teilbereiche, teste dich und vergleiche Ausbildung und Studium.</p>
+</div>
+<div class="kpis" aria-label="Kurzüberblick">
+<div class="kpi"><b>6</b><span>Teilbereiche</span></div>
+<div class="kpi"><b>4</b><span>Ausbildungs&shy;berufe</span></div>
+<div class="kpi"><b>5</b><span>Studiengänge im Vergleich</span></div>
+</div>
+</div>
+
+<div class="plan" id="bereiche" aria-label="Teilbereiche der Logistik entlang der Wertschöpfungskette">
+<div class="tabs" id="tabs" role="group" aria-label="Teilbereich wählen"></div>
+<div class="data" id="dataline">Informationsfluss: Bestellungen, Lieferavise, Lagerbestände, Tracking</div>
+<div class="spans" aria-hidden="true">
+<div class="span" id="sp-b" style="grid-column:1/3">Beschaffungslogistik</div>
+<div class="span" id="sp-p">Produktionslogistik</div>
+<div class="span" id="sp-a" style="grid-column:4/6">Absatzlogistik</div>
+</div>
+<div class="chain" id="chain"></div>
+<div class="track" aria-hidden="true"><svg class="pallet" viewBox="0 0 34 26"><rect x="2" y="2" width="30" height="16" rx="1" fill="#c98a3c"/><rect x="2" y="2" width="30" height="5" fill="#e0a95a"/><rect x="0" y="19" width="34" height="3" fill="#7a5226"/><rect x="2" y="22" width="5" height="4" fill="#7a5226"/><rect x="14.5" y="22" width="5" height="4" fill="#7a5226"/><rect x="27" y="22" width="5" height="4" fill="#7a5226"/></svg></div>
+<div class="waste" id="waste">Entsorgungslogistik: Reststoffe, Abfälle, Retouren, Leergut, Recycling</div>
+<div class="detail" id="detail" aria-live="polite"></div>
+<p class="small" style="margin-top:12px">Grafik nach M2 (Eisenschink, Die Prüfung der Wirtschaftsfachwirte, 8. Aufl. 2021, S. 295), ergänzt um die Informationslogistik aus M1/M3.</p>
+</div>
+</div></header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-sup" viewBox="0 0 88 64"><rect x="8" y="22" width="48" height="34" fill="#9aa3ad"/><rect x="8" y="22" width="48" height="6" fill="#c3c9cf"/><polygon points="8,22 22,10 22,22" fill="#6b747e"/><polygon points="22,22 36,10 36,22" fill="#6b747e"/><polygon points="36,22 50,10 50,22" fill="#6b747e"/><rect x="60" y="6" width="8" height="50" fill="#6b747e"/><rect x="16" y="38" width="12" height="18" fill="#15171a"/><rect x="34" y="36" width="14" height="8" fill="#ffd23f"/><rect x="0" y="56" width="88" height="4" fill="#4d535b"/></symbol>
+<symbol id="i-in" viewBox="0 0 88 64"><rect x="8" y="6" width="4" height="52" fill="#4d535b"/><rect x="76" y="6" width="4" height="52" fill="#4d535b"/><rect x="8" y="22" width="72" height="3" fill="#d9480f"/><rect x="8" y="40" width="72" height="3" fill="#d9480f"/><rect x="14" y="8" width="16" height="14" fill="#c98a3c"/><rect x="34" y="12" width="14" height="10" fill="#e0a95a"/><rect x="52" y="8" width="20" height="14" fill="#c98a3c"/><rect x="14" y="28" width="22" height="12" fill="#e0a95a"/><rect x="42" y="26" width="14" height="14" fill="#c98a3c"/><rect x="18" y="46" width="18" height="12" fill="#c98a3c"/><rect x="50" y="48" width="22" height="10" fill="#e0a95a"/><rect x="0" y="58" width="88" height="4" fill="#4d535b"/></symbol>
+<symbol id="i-pro" viewBox="0 0 88 64"><polygon points="6,58 6,30 24,20 24,30 42,20 42,30 60,20 60,58" fill="#0f766e"/><rect x="64" y="8" width="10" height="50" fill="#4d535b"/><rect x="62" y="4" width="14" height="6" fill="#d9480f"/><rect x="12" y="38" width="10" height="10" fill="#ffd23f"/><rect x="28" y="38" width="10" height="10" fill="#ffd23f"/><rect x="44" y="38" width="10" height="10" fill="#ffd23f"/><circle cx="33" cy="12" r="5" fill="#c3c9cf"/><circle cx="42" cy="6" r="4" fill="#c3c9cf"/><rect x="0" y="58" width="88" height="4" fill="#4d535b"/></symbol>
+<symbol id="i-out" viewBox="0 0 88 64"><rect x="6" y="14" width="50" height="40" fill="#ffd23f"/><rect x="6" y="14" width="50" height="40" fill="none" stroke="#15171a" stroke-width="2"/><rect x="58" y="26" width="24" height="28" fill="#15171a"/><rect x="62" y="30" width="12" height="10" fill="#9aa3ad"/><circle cx="20" cy="56" r="6" fill="#15171a"/><circle cx="68" cy="56" r="6" fill="#15171a"/><circle cx="20" cy="56" r="2.5" fill="#c3c9cf"/><circle cx="68" cy="56" r="2.5" fill="#c3c9cf"/><rect x="14" y="22" width="34" height="4" fill="#15171a"/></symbol>
+<symbol id="i-cus" viewBox="0 0 88 64"><polygon points="18,30 44,8 70,30" fill="#d9480f"/><rect x="22" y="30" width="44" height="28" fill="#e9e5dc"/><rect x="38" y="40" width="12" height="18" fill="#15171a"/><rect x="26" y="36" width="9" height="9" fill="#4fd1c5"/><rect x="54" y="36" width="9" height="9" fill="#4fd1c5"/><rect x="6" y="48" width="14" height="10" fill="#c98a3c"/><rect x="0" y="58" width="88" height="4" fill="#4d535b"/></symbol>
+</svg>
+
+<main>
+<section class="band" id="wer"><div class="wrap">
+<h2>Wer spricht hier?</h2>
+<p>Sechs Logistikerinnen und Logistiker erzählen kurz von ihrer Arbeit (sinngemäß nach M1). Ordne jede Aussage dem passenden Teilbereich zu. So belegst du gleich Aufgabe 1: Logistik steckt in fast allen Bereichen des Unternehmens.</p>
+<div class="bar"><span class="score" id="score">0 / 6</span><span class="small" id="scoretxt">Noch keine Antwort.</span><button class="btn ghost" id="qreset" type="button">Zurücksetzen</button></div>
+<div class="qgrid" id="quiz"></div>
+</div></section>
+
+<section class="band" id="anforderungen" style="background:var(--panel)"><div class="wrap">
+<h2>Was ein Logistiker können muss</h2>
+<p>Aus den Aussagen in M1 lässt sich ein Anforderungsprofil ablesen. Schätze dich selbst ein: Rechts siehst du, welche Wege in die Logistik zu deinem Profil passen könnten. Das ist eine Orientierung, kein Test.</p>
+<div class="skill">
+<div id="sliders"></div>
+<div class="res"><h3 style="margin-bottom:10px">Diese Wege passen zu dir</h3><div id="rank"></div><p class="small" style="margin:10px 0 0">Gewichtung: eigene Einschätzung auf Grundlage der Berufsbeschreibungen von IHK und Hochschulen.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="info"><div class="wrap">
+<h2>Ware und Information laufen parallel</h2>
+<p>In M3 erhält jede Person in der Lieferkette zur richtigen Zeit eine bestimmte Information. Erst dadurch kann die Ware fließen. Schalte den Informationsfluss aus und sieh, was dann passiert (Aufgabe 5).</p>
+<div class="bar"><button class="btn" id="toggleInfo" type="button" aria-pressed="true">Informationsfluss ausschalten</button><span class="small">Realwirtschaft = Warenfluss · Informationstechnik = Informationsfluss</span></div>
+<div class="lanes" id="lanes"></div>
+</div></section>
+
+<section class="band" id="ausbildung" style="background:var(--yd)"><div class="wrap">
+<h2>Wege nach der Schule: Ausbildung</h2>
+<p>Logistik-Ausbildungen sind dual: Du lernst im Betrieb und in der Berufsschule und bekommst von Anfang an eine Ausbildungsvergütung. Ihre Höhe richtet sich nach der Branche des Betriebs und dem Tarif.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" id="studium"><div class="wrap">
+<h2>Logistik studieren: fünf Studiengänge im Vergleich</h2>
+<p>Ob Vollzeit an einer Hochschule oder dual mit Praxispartner: Die Studiengänge setzen unterschiedliche Schwerpunkte in Technik, Wirtschaft und IT. Filtere, wähle bis zu drei aus und vergleiche sie in der Tabelle darunter. Die Balken Technik, Wirtschaft und IT sind eine Einschätzung anhand der Studieninhalte.</p>
+<div class="filters" role="group" aria-label="Filter">
+<button class="tab" type="button" data-f="alle" aria-pressed="true">Alle</button>
+<button class="tab" type="button" data-f="voll" aria-pressed="false">Vollzeit</button>
+<button class="tab" type="button" data-f="dual" aria-pressed="false">Dual möglich</button>
+<button class="tab" type="button" data-f="bay" aria-pressed="false">In Bayern</button>
+<button class="tab" type="button" data-f="frei" aria-pressed="false">Ohne Studiengebühren</button>
+</div>
+<div class="cols" id="progs"></div>
+<h3 style="margin:26px 0 10px">Dein Vergleich</h3>
+<div id="cmp"></div>
+<div class="paths">
+<div class="path"><h3>Ausbildung</h3><p>2–3 Jahre, sofort Geld und Praxis. Mit Abitur oft auf 2,5 Jahre verkürzbar. Danach Weiterbildung, z. B. zum Fachwirt, oder Studium.</p></div>
+<div class="path"><h3>Duales Studium</h3><p>Bachelor plus Praxis im Unternehmen, meist mit Vergütung. Du brauchst vorher einen Vertrag mit einem Praxispartner.</p></div>
+<div class="path"><h3>Vollzeitstudium</h3><p>7 Semester mit Praxissemester an einer Hochschule. Mehr Theorie und Wahlfreiheit, danach ist ein Master möglich, etwa an der OTH Regensburg oder der TH Nürnberg.</p></div>
+</div>
+<p class="small" style="margin-top:12px">Stand der Angaben: Recherche am 01.12.2026 auf den Seiten der Hochschulen, des BIBB und der IHK. Fristen und Zulassung ändern sich: vor einer Bewerbung immer auf der Hochschulseite prüfen.</p>
+</div></section>
+
+<section class="band" id="aufgaben" style="background:var(--panel)"><div class="wrap">
+<h2>Arbeitsaufträge</h2>
+<p><b>Mindestziel für alle:</b> Du kannst die Teilbereiche der Logistik nennen, ihnen Tätigkeiten zuordnen und einen Ausbildungs- und einen Studienweg beschreiben.</p>
+<div id="tasks"></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+<h2 style="color:var(--y)">Quellen</h2>
+<ul>
+<li>M1–M3 und Aufgaben 1–5: Schulbuchmaterial „Logistiker – ein Beruf mit vielen Facetten“; M2 nach Eisenschink, Die Prüfung der Wirtschaftsfachwirte, 8. Aufl. 2021, S. 295; M3 nach ntu, Informationslogistik (Abruf 21.12.2021). Aussagen auf dieser Seite sinngemäß wiedergegeben.</li>
+<li>Ausbildungsberufe: <a href="https://www.bibb.de/dienst/berufesuche/profile/apprenticeship/89787i6u">BIBB Fachkraft für Lagerlogistik</a>, <a href="https://www.ihk.de/bayreuth/hauptnavigation/service/ausbildung/ausbildungsberufe-von-a-bis-z/fachlagerist-6189860">IHK Fachlagerist/-in</a>, <a href="https://www.ihk-muenchen.de/ausbildung-fortbildung/berufsorientierung/ausbildungsberufe/kaufmaennische-berufe/kaufmann-frau-spedition-logistikdienstleistung/">IHK München Kaufleute für Spedition und Logistikdienstleistung</a>, <a href="https://www.regensburg.de/sixcms/media.php/464/slsk_info.pdf">Kurzinfo Verkürzung</a></li>
+<li>Studium: <a href="https://www.thws.de/en/studies-at-thws/studying-at-thws/degree-programmes/logistics-en">THWS Logistik</a>, <a href="https://mediapool.hm.edu/media/dachmarke/dm_lokal/hauptabteilung2/studienberatung/flyer_11/FK09_WI_Logistik.pdf">HM Wirtschaftsingenieurwesen Logistik</a>, <a href="https://www.bibb.de/dienst/ausbildungplus/de/dualer_studiengang/ansehen/17301">OTH Amberg-Weiden Logistik &amp; Digitalisierung</a>, <a href="https://www.bibb.de/dienst/ausbildungplus/de/dualer_studiengang/ansehen/7216">DHBW Mannheim BWL – Spedition, Transport und Logistik</a>, <a href="https://www.iu.de/bachelor/betriebswirtschaftslehre/duales-studium/logistikmanagement/dms/">IU BWL – Logistikmanagement (dual)</a></li>
+</ul>
+<p class="small" style="color:#b4b8bd;margin-top:14px">Wirtschaftsinformatik 10 (WWG) · Aventinus-Gymnasium Burghausen · LB 1.2 Logistik als bereichsübergreifender Prozess</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('logi_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('logi_'+k,JSON.stringify(v))}catch(e){}}};
+
+const ST=[{id:'sup',n:'Lieferanten'},{id:'in',n:'Eingangslager'},{id:'pro',n:'Produktion / Zwischenlager'},{id:'out',n:'Ausgangslager'},{id:'cus',n:'Kunden'}];
+const TB=[
+{id:'b',n:'Beschaffung',full:'Beschaffungslogistik',st:['sup','in'],sp:['sp-b'],
+ q:'Ich sorge dafür, dass das Material in der richtigen Menge, pünktlich und in guter Qualität ankommt. Dazu suche ich passende Lieferanten aus und prüfe die gelieferte Ware.',
+ t:['Transport vom Lieferanten bis zum Wareneingang','Warenannahme und Prüfung von Menge und Qualität','Einlagerung oder Weitertransport zum Verbrauchsort','Lieferanten auswählen und mit ihnen kommunizieren'],
+ k:['Verhandlungsgeschick','Genauigkeit','Englisch'],job:'Kaufleute für Spedition, Studium Logistik'},
+{id:'l',n:'Lager',full:'Lagerlogistik',st:['in','out'],sp:[],
+ q:'Ich bewahre Rohstoffe und Waren sicher und geordnet im Lager auf und verwalte die Bestände.',
+ t:['Güter strukturiert und sicher einlagern','Lagerbestände erfassen und verwalten','Kommissionieren: Waren für Aufträge zusammenstellen','Inventur und Lagerplätze organisieren'],
+ k:['Sorgfalt','Überblick','Technikverständnis (Stapler, Scanner)'],job:'Fachlagerist/-in, Fachkraft für Lagerlogistik'},
+{id:'p',n:'Produktion',full:'Produktionslogistik',st:['pro'],sp:['sp-p'],
+ q:'Ich versorge die Fertigung mit dem richtigen Material, in der richtigen Menge, am richtigen Platz und zur richtigen Zeit. Ich plane Transportwege und halte die Bestände in der Produktion niedrig.',
+ t:['Innerbetrieblicher Transport von Rohstoffen, Zwischen- und Endprodukten','Zwischenlagerung, Mengen- und Qualitätskontrolle','Güterströme räumlich und zeitlich abstimmen','Lagerbestände in der Produktion gering halten'],
+ k:['Planungsgeschick','Prozessdenken','Teamarbeit mit der Fertigung'],job:'Fachkraft für Lagerlogistik, Wirtschaftsingenieurwesen Logistik'},
+{id:'a',n:'Absatz',full:'Absatzlogistik',st:['out','cus'],sp:['sp-a'],
+ q:'Ich stelle unseren Kunden die bestellten Waren in vereinbarter Qualität bereit. Dabei gleiche ich Unterschiede bei Ort, Zeit und Menge zwischen Produktion und Nachfrage aus und kümmere mich um Verpackung und Service.',
+ t:['Fertigprodukte lagern und bereitstellen','Aufträge und Bestellungen mit Kunden abwickeln','Verpacken, versenden, ggf. selbst ausliefern','Zusatzleistungen und Service'],
+ k:['Kundenorientierung','Organisationstalent','Belastbarkeit bei Termindruck'],job:'Kaufleute für Spedition, BWL – Logistikmanagement'},
+{id:'e',n:'Entsorgung',full:'Entsorgungslogistik',st:[],sp:[],waste:1,
+ q:'Ich sorge dafür, dass alle Reste entlang der Wertschöpfungskette wiederaufbereitet, recycelt oder fachgerecht entsorgt werden, von der Verpackung bis zu nicht benötigten Rohstoffen.',
+ t:['Abfälle in Produktion und Verpackung vermeiden oder vermindern','Abfälle verwerten und recyceln','Retouren und Leergut zurückführen','Nachweise über Gefahrstoffe führen'],
+ k:['Umweltbewusstsein','Rechtskenntnis','Genauigkeit'],job:'Fachkraft für Lagerlogistik, Studium mit Nachhaltigkeitsschwerpunkt'},
+{id:'i',n:'Information / IT',full:'Informationslogistik',st:ST.map(s=>s.id),sp:[],data:1,
+ q:'Neben dem Warenfluss gibt es immer einen Informationsfluss. Deshalb kümmere ich mich auch um die IT. Ohne Computer läuft in der Logistik kaum noch etwas.',
+ t:['Informationsflüsse digitalisieren (ERP, Lagerverwaltung)','Informationen intern und extern bereitstellen, z. B. für Lieferanten und Speditionen','Sendungsverfolgung (Tracking) in Echtzeit','Daten für Planung und Disposition auswerten'],
+ k:['IT-Kenntnisse','analytisches Denken','Kommunikation'],job:'Logistik & Digitalisierung, Wirtschaftsinformatik'}
+];
+
+let cur=store.get('tb','b');
+const tabs=$('#tabs');
+tabs.innerHTML=TB.map(t=>`<button class="tab" type="button" data-id="${t.id}" aria-pressed="false">${t.n}</button>`).join('');
+$('#chain').innerHTML=ST.map(s=>`<div class="st" id="st-${s.id}"><svg aria-hidden="true"><use href="#i-${s.id}"/></svg><b>${s.n}</b></div>`).join('');
+function show(id){
+ const t=TB.find(x=>x.id===id)||TB[0];cur=t.id;store.set('tb',cur);
+ tabs.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===t.id));
+ ST.forEach(s=>$('#st-'+s.id).classList.toggle('on',t.st.includes(s.id)));
+ ['sp-b','sp-p','sp-a'].forEach(s=>$('#'+s).classList.toggle('on',t.sp.includes(s)));
+ $('#waste').classList.toggle('on',!!t.waste);$('#dataline').classList.toggle('on',!!t.data);
+ $('#detail').innerHTML=`<div><h3>${t.full}</h3><p class="quote">${t.q}</p><p class="small">sinngemäß nach M1</p></div>
+ <div><h3>Typische Aufgaben</h3><ul>${t.t.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+ <div><h3>Was du mitbringen solltest</h3><p>${t.k.map(x=>`<span class="tag">${x}</span>`).join('')}</p><p class="small"><b>Passende Wege:</b> ${t.job}</p></div>`;
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)show(b.dataset.id)});
+show(cur);
+
+/* Quiz */
+const QS=[0,4,5,3,2,1].map(i=>TB[i]);
+let ans=store.get('quiz',{});
+function quiz(){
+ $('#quiz').innerHTML=QS.map((t,qi)=>`<div class="q"><p>„${t.q}“</p><div class="opts">${TB.map(o=>{const a=ans[qi];let c='';if(a===o.id)c=a===t.id?'ok':'no';else if(a&&o.id===t.id&&a!==t.id)c='';return `<button class="opt ${c}" type="button" data-q="${qi}" data-o="${o.id}">${o.n}</button>`}).join('')}</div>${ans[qi]&&ans[qi]!==t.id?'<p class="small" style="margin:8px 0 0">Nicht ganz. Achte auf die Schlüsselwörter im Text.</p>':''}</div>`).join('');
+ const ok=QS.filter((t,i)=>ans[i]===t.id).length,n=Object.keys(ans).length;
+ $('#score').textContent=ok+' / 6';
+ $('#scoretxt').textContent=n===0?'Noch keine Antwort.':ok===6?'Alles richtig: Logistik ist in Beschaffung, Lager, Produktion, Absatz, Entsorgung und IT tätig.':`${n} beantwortet, ${ok} richtig.`;
+}
+$('#quiz').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;ans[b.dataset.q]=b.dataset.o;store.set('quiz',ans);quiz()});
+$('#qreset').addEventListener('click',()=>{ans={};store.set('quiz',ans);quiz()});
+quiz();
+
+/* Skills */
+const SK=[['org','Organisation & Planung'],['gen','Genauigkeit & Sorgfalt'],['kom','Kommunikation'],['it','IT & Daten'],['tech','Technik & Mathe'],['hand','Praktisch anpacken'],['eng','Englisch']];
+const WAYS=[
+{n:'Fachkraft für Lagerlogistik',w:{org:2,gen:3,kom:1,it:1,tech:1,hand:3,eng:0}},
+{n:'Kaufleute Spedition & Logistik',w:{org:3,gen:2,kom:3,it:1,tech:0,hand:0,eng:3}},
+{n:'Duales Studium BWL Logistik',w:{org:3,gen:1,kom:3,it:1,tech:1,hand:1,eng:2}},
+{n:'Wirtschaftsingenieur Logistik',w:{org:2,gen:1,kom:1,it:1,tech:3,hand:1,eng:1}},
+{n:'Logistik & Digitalisierung',w:{org:2,gen:1,kom:1,it:3,tech:2,hand:0,eng:1}}];
+let sv=store.get('sk',{org:4,gen:3,kom:4,it:3,tech:2,hand:3,eng:3});
+$('#sliders').innerHTML=SK.map(([k,l])=>`<div class="sl"><label for="sl-${k}">${l}</label><input type="range" id="sl-${k}" min="1" max="5" step="1" value="${sv[k]??3}" data-k="${k}"><span class="num" id="v-${k}">${sv[k]??3}</span></div>`).join('');
+function rank(){
+ const r=WAYS.map(w=>{let s=0,m=0;for(const k in w.w){s+=w.w[k]*(sv[k]??3);m+=w.w[k]*5}return{n:w.n,p:Math.round(s/m*100)}}).sort((a,b)=>b.p-a.p);
+ $('#rank').innerHTML=r.map(x=>`<div class="rrow"><span>${x.n}</span><div class="rbar"><i style="width:${x.p}%"></i></div><span class="num">${x.p} %</span></div>`).join('');
+}
+$('#sliders').addEventListener('input',e=>{const k=e.target.dataset.k;if(!k)return;sv[k]=+e.target.value;$('#v-'+k).textContent=sv[k];store.set('sk',sv);rank()});
+rank();
+
+/* Info flow */
+const LN=[
+['Monteur am Band','baut ein Bauteil in das nächste Fahrzeug ein','erfährt, welches Bauteil in genau dieses Fahrzeug gehört','baut das falsche Teil ein oder wartet'],
+['Lkw-Fahrer der Spedition','holt Bauteile ab und entlädt sie im Automobilwerk','erfährt, wo er was abholt und wann er an welchem Platz entlädt','fährt zur falschen Zeit an den falschen Ort'],
+['Disponent der Spedition','plant den Einsatz der Lkw','erhält die Meldung, wann wo welche Mengen abzuholen und zu liefern sind','Lkw fahren halb leer oder fehlen'],
+['Hersteller des Bauteils','produziert und liefert die Bauteile','erhält die Meldung, wann welche Mengen abgerufen werden','produziert zu viel, zu wenig oder zu spät']];
+let infoOn=true;
+function lanes(){
+ $('#lanes').className='lanes'+(infoOn?'':' off');
+ $('#lanes').innerHTML=`<div class="lane"><span class="lhead">Person</span><span class="lhead">Warenfluss (real)</span><span class="lhead">Informationsfluss (IT)</span></div>`+LN.map(l=>`<div class="lane"><div class="who">${l[0]}</div><div class="ware">${l[1]}</div><div class="info">${infoOn?l[2]:'Keine Information: '+l[3]}</div></div>`).join('');
+ const b=$('#toggleInfo');b.textContent=infoOn?'Informationsfluss ausschalten':'Informationsfluss einschalten';b.setAttribute('aria-pressed',infoOn);
+}
+$('#toggleInfo').addEventListener('click',()=>{infoOn=!infoOn;lanes()});
+lanes();
+
+/* Ausbildung */
+const AB=[
+{n:'Fachlagerist/-in',d:'2 Jahre',s:'mind. Mittelschulabschluss',t:'Güter annehmen, anhand der Begleitpapiere prüfen, auspacken, sortieren und zum Bestimmungsort im Betrieb bringen.',x:'Anschließend in einem dritten Jahr zur Fachkraft für Lagerlogistik weiter.'},
+{n:'Fachkraft für Lagerlogistik',d:'3 Jahre',s:'meist Mittlere Reife',t:'Lagern, kontrollieren, kommissionieren, verpacken und versenden; wirkt bei der Planung logistischer Abläufe mit. Einsatz in Industrie, Handel und Speditionen.',x:'Die ersten beiden Jahre sind identisch mit dem Fachlageristen.'},
+{n:'Kaufleute für Spedition und Logistikdienstleistung',d:'3 Jahre (mit Abitur oft 2,5)',s:'Mittlere Reife oder (Fach-)Abitur empfohlen',t:'Planen, organisieren und überwachen Transporte im In- und Ausland, entwickeln Logistiklösungen, z. B. optimale Routen, und arbeiten mit Zoll- und Frachtpapieren.',x:'Arbeitsplatz vor allem im Büro; Englisch wichtig.'},
+{n:'Berufskraftfahrer/-in',d:'3 Jahre',s:'kein bestimmter Abschluss vorgeschrieben',t:'Transportieren Güter mit dem Lkw, sichern die Ladung und übergeben Sendungen beim Kunden.',x:'Führerschein wird in der Ausbildung erworben.'}];
+$('#cards').innerHTML=AB.map(a=>`<div class="card"><h3>${a.n}</h3><div class="meta"><span class="tag">${a.d}</span><span class="tag">${a.s}</span></div><p>${a.t}</p><p class="small" style="margin:0">${a.x}</p></div>`).join('');
+
+/* Studium */
+const PR=[
+{id:'thws',n:'Logistik',u:'TH Würzburg-Schweinfurt',a:'B.Eng.',d:'7 Semester, 210 ECTS',f:'Vollzeit; dual als Verbund mit Ausbildung (9 Sem.)',o:'Schweinfurt',bay:1,dual:1,voll:1,frei:1,z:'zulassungsfrei; Bewerbung i. d. R. 1.4.–15.6.',k:'keine Studiengebühren, nur Semesterbeitrag',b:'TWIN: Deutsch oder Englisch, Wechsel im Studium möglich; Projektarbeit in Kleingruppen',m:{T:2,W:2,I:2}},
+{id:'hm',n:'Wirtschafts&shy;ingenieurwesen Logistik',u:'Hochschule München',a:'B.Eng.',d:'7 Semester, 210 ECTS',f:'Vollzeit; dual möglich',o:'München',bay:1,dual:1,voll:1,frei:1,z:'zulassungsbeschränkt, Bewerbung über Hochschulstart bis 15.7.',k:'keine Studiengebühren, nur Semesterbeitrag',b:'Technik und Mathematik plus Produktions- und Distributionslogistik, Supply Chain Management; Praxissemester',m:{T:3,W:2,I:1}},
+{id:'oth',n:'Logistik &amp; Digitalisierung',u:'OTH Amberg-Weiden',a:'B.Sc.',d:'7 Semester, 210 ECTS',f:'Vollzeit oder dual (praxisintegrierend)',o:'Weiden i. d. OPf.',bay:1,dual:1,voll:1,frei:1,z:'Abitur oder Fachhochschulreife',k:'keine Studiengebühren, nur Semesterbeitrag',b:'Wirtschaft, Recht und IT; digitale Logistik, eProcurement, Supply Chain 4.0',m:{T:1,W:2,I:3}},
+{id:'dhbw',n:'BWL – Spedition, Transport und Logistik',u:'DHBW Mannheim',a:'B.A.',d:'3 Jahre',f:'nur dual: alle 12 Wochen Wechsel Hochschule/Betrieb',o:'Mannheim (Baden-Württemberg)',bay:0,dual:1,voll:0,frei:1,z:'Abitur oder Fachhochschulreife plus Vertrag mit Partnerunternehmen; Start 1. Oktober',k:'keine Studiengebühren, Vergütung durch den Betrieb',b:'Verkehrsbetriebslehre (Straße, See, Luft); Exkursionen zu den Nordseehäfen',m:{T:1,W:3,I:1}},
+{id:'iu',n:'BWL – Logistik&shy;management (dual)',u:'IU Internationale Hochschule',a:'B.A.',d:'7 Semester, 210 ECTS',f:'nur dual: 2 Tage Theorie, 3 Tage Praxis pro Woche',o:'u. a. München, Nürnberg, Regensburg, Augsburg oder virtuell',bay:1,dual:1,voll:0,frei:0,z:'Vertrag mit Praxispartner',k:'private Hochschule: Studiengebühren',b:'Studium auch online am virtuellen Campus; Partner z. B. Paketdienste',m:{T:1,W:3,I:2}}];
+let flt='alle',sel=store.get('sel',['thws','oth']);
+const ML={T:'Technik',W:'Wirtschaft',I:'IT'};
+function progs(){
+ const vis=PR.filter(p=>flt==='alle'||p[flt]);
+ $('#progs').innerHTML=vis.length?vis.map(p=>`<div class="prog ${sel.includes(p.id)?'sel':''}"><h3>${p.n}</h3><div class="uni">${p.u} · ${p.a}</div><div class="small">${p.d} · ${p.o}</div><div class="mix">${Object.keys(ML).map(k=>`<span>${ML[k]}</span><div class="rbar"><i style="width:${p.m[k]/3*100}%"></i></div>`).join('')}</div><p class="small" style="margin:0">${p.b}</p><label class="pick"><input type="checkbox" id="pk-${p.id}" data-id="${p.id}" ${sel.includes(p.id)?'checked':''}> Vergleichen</label></div>`).join(''):'<div class="empty">Kein Studiengang passt zu diesem Filter.</div>';
+ const S=PR.filter(p=>sel.includes(p.id));
+ const rows=[['Hochschule','u'],['Abschluss','a'],['Dauer','d'],['Studienform','f'],['Ort','o'],['Zugang','z'],['Kosten','k'],['Besonderheit','b']];
+ $('#cmp').innerHTML=S.length?`<div class="scroll"><table class="stack"><thead><tr><th>Merkmal</th>${S.map(p=>`<th>${p.n}</th>`).join('')}</tr></thead><tbody>${rows.map(([l,k])=>`<tr><th>${l}</th>${S.map(p=>`<td data-l="${p.n.replace(/&shy;/g,'').replace(/&amp;/g,'&')}">${p[k]}</td>`).join('')}</tr>`).join('')}<tr><th>Schwerpunkt</th>${S.map(p=>`<td data-l="${p.n.replace(/&shy;/g,'').replace(/&amp;/g,'&')}">${Object.keys(ML).filter(k=>p.m[k]===3).map(k=>ML[k]).join(', ')||'ausgewogen'}</td>`).join('')}</tr></tbody></table></div>`:'<div class="empty">Wähle oben mindestens einen Studiengang mit „Vergleichen“ aus.</div>';
+}
+document.querySelector('.filters').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;flt=b.dataset.f;document.querySelectorAll('.filters .tab').forEach(x=>x.setAttribute('aria-pressed',x===b));progs()});
+$('#progs').addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;if(e.target.checked){sel.push(id);if(sel.length>3)sel.shift()}else sel=sel.filter(x=>x!==id);store.set('sel',sel);progs()});
+progs();
+
+/* Aufgaben */
+const TK=[
+{n:'1',l:'⭐ AFB I',t:'Belegen Sie, dass die Logistik in nahezu allen Bereichen des Unternehmens tätig ist (M1).',h:'Löse zuerst „Wer spricht hier?“. Notiere zu jedem Bereich eine Tätigkeit aus der Sprechblase.',s:'Beschaffung (Material beschaffen, Lieferanten auswählen), Lager (Erfassung, Einlagerung, Verwaltung), Produktion (innerbetrieblicher Transport, Zwischen- und Endprodukte), Absatz (Warenausgang, Auslieferung, Verpackung, Service), Entsorgung (Abfälle, Wiederaufbereitung), IT-Bereich (Digitalisierung der Informationsflüsse).'},
+{n:'2',l:'⭐⭐ AFB II',t:'Erläutern Sie Anforderungen, die an einen Logistiker gestellt werden (M1).',h:'Nutze die Kärtchen „Was du mitbringen solltest“ und den Abschnitt „Anforderungen“. Begründe jede Anforderung mit einer Tätigkeit.',s:'Die Tätigkeiten erfordern Organisationstalent, Überblick und umsichtige Planung sowie präzises, gründliches Arbeiten. Je nach Einsatzbereich sind Fachkenntnisse nötig. Weil Logistik mit vielen Abteilungen zusammenarbeitet, sind kommunikative Kompetenzen wichtig.'},
+{n:'3',l:'⭐⭐ AFB II · Gruppenarbeit',t:'Recherchieren Sie arbeitsteilig, mit welchen Aufgaben sich die Teilbereiche der Logistik beschäftigen, und präsentieren Sie Ihre Ergebnisse (M2). Gruppe A Beschaffung, B Produktion, C Absatz, D Entsorgung, E Lager und Information.',h:'Startpunkt: Teilbereich oben in der Grafik anklicken. Ergänze mit einem Beispiel aus einem echten Unternehmen. Max. 2 Minuten Präsentation.',s:'Beschaffung: Transport vom Lieferanten, Warenannahme und -prüfung, Einlagerung. Produktion: Transport im Produktionsbereich, Zwischenlagerung, Kontrolle, Koordination der Güterströme. Absatz: Lagerung und Bereitstellung von Fertigprodukten, Auftragsabwicklung, Verpackung, Versand, Zusatzleistungen. Entsorgung: Abfälle vermeiden, verwerten, recyceln, Nachweise über Gefahrstoffe.'},
+{n:'4',l:'⭐⭐ AFB II',t:'Begründen Sie, weshalb es sinnvoll ist, dass sich die Logistik auch um die Lagerverwaltung kümmert (M2).',h:'Denk an das Stichwort „Schnittstelle“: Was passiert, wenn eine Ware zwischen zwei Abteilungen den Besitzer wechselt?',s:'Kerngedanke der Logistik: Der gesamte Waren- und Rohstofffluss wird von einer Abteilung koordiniert. Übernimmt sie auch das Lager, entstehen weniger Schnittstellen. Jede Unterbrechung des Prozesses birgt Fehler- und Störungspotenzial.'},
+{n:'5',l:'⭐⭐/⭐⭐⭐ AFB II–III',t:'Erläutern Sie, inwiefern auch in der Logistik realwirtschaftliche und informationstechnologische Prozesse miteinander verknüpft sind (M3).',h:'Schalte im Abschnitt „Ware und Information“ den Informationsfluss aus. ⭐⭐⭐ Zusatz: Nenne ein IT-System, das die Verknüpfung herstellt (z. B. ERP, Lagerverwaltung, Tracking).',s:'Die Logistik steuert den Warenfluss innerhalb und außerhalb des Unternehmens und ist dazu mit Abteilungen, Lieferanten, Kunden und Dienstleistern vernetzt. Für hohe Effizienz sind die realen Prozesse digital abgebildet, etwa durch Tracking oder Lagerverwaltungssoftware, die den Standort von Waren in Echtzeit zeigt.'},
+{n:'6',l:'⭐⭐⭐ Experte',t:'Vergleichen Sie zwei Studiengänge und eine Ausbildung aus dieser Seite und begründen Sie, welcher Weg zu Ihrem Anforderungsprofil am besten passt.',h:'Nutze den Vergleich und dein Ergebnis bei „Anforderungen“. Kriterien: Dauer, Praxisanteil, Kosten, Schwerpunkt.',s:'Individuelle Lösung. Ein gutes Urteil nennt mindestens drei Kriterien, wägt Vor- und Nachteile ab und schließt mit einer begründeten Entscheidung.'}];
+$('#tasks').innerHTML=TK.map(t=>`<div class="task"><p style="margin:0 0 4px"><b>Aufgabe ${t.n}</b> · <span class="lvl">${t.l}</span></p><p style="margin:0">${t.t}</p><details><summary>Hilfekarte</summary><p>${t.h}</p></details><details><summary>Lösungsvorschlag zum Vergleich (erst nach eigener Bearbeitung öffnen)</summary><p>${t.s}</p></details></div>`).join('');
+}
+</script>
+</body>
+</html>
