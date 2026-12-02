@@ -1,0 +1,90 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Technik 10 · 16×50 Kraul PD/PB 8-5er Zug…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Technik: Technikübungen, Zugzahl, Atmung und Wassergefühl. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Technik 10",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul \"Abklatschen\" / Rücken \"Abklatschen\"",
+       "category": "wasser",
+       "description": "Kraul \"Abklatschen\" / Rücken \"Abklatschen\"",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "25m Delphin zügig 75m Kraul locker",
+       "category": "wasser",
+       "description": "25m Delphin zügig 75m Kraul locker",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA2 · Abg. 2:00",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul (PB) jeder 3. Kraul/Rücken",
+       "category": "wasser",
+       "description": "Kraul (PB) jeder 3. Kraul/Rücken",
+       "reps": "100 m",
+       "rest": 60,
+       "load": "GA1",
+       "sets": 12,
+       "note": ""
+      },
+      {
+       "name": "25m Kraul zügig \"Abklatschen\" 25m bel.",
+       "category": "wasser",
+       "description": "25m Kraul zügig \"Abklatschen\" 25m bel.",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul PD/PB 8-5er Zug je 2 Stück",
+       "category": "wasser",
+       "description": "Kraul PD/PB 8-5er Zug je 2 Stück",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 16,
+       "note": "8–16 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "GA1 36 · 2×800 Kraul / Rücken locker",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Grundlagenausdauer: längere Serien im ruhigen, gleichmäßigen Tempo. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "GA1 36",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200–500 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Kraul technische Übungen / 15-25m Tauchen + K…",
+       "category": "wasser",
+       "description": "50m Kraul technische Übungen / 15-25m Tauchen + Kraul \"normal\" / 50m Kraul technische Übungen / 25m Kraul ohne Atmen + locker",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 8,
+       "note": "50m Kraul technische Übungen / 15-25m Tauchen + Kraul \"normal\" / 50m Kraul tech…"
+      },
+      {
+       "name": "Kraul / Rücken locker",
+       "category": "wasser",
+       "description": "Kraul / Rücken locker",
+       "reps": "800 m",
+       "rest": 0,
+       "load": "GA1",
+       "sets": 2,
+       "note": "Runde: 5×150 + 50 · Abg./P: 20''"
+      },
+      {
+       "name": "bel. Technik, WG i.W.",
+       "category": "wasser",
+       "description": "bel. Technik, WG i.W.",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul mit PB / Rücken locker",
+       "category": "wasser",
+       "description": "Kraul mit PB / Rücken locker",
+       "reps": "550 m",
+       "rest": 0,
+       "load": "GA1",
+       "sets": 2,
+       "note": "Runde: 5×100 + 50 · Abg./P: 15''"
+      },
+      {
+       "name": "beliebig GA1/locker keine Paddles/kein Kraul ganz…",
+       "category": "wasser",
+       "description": "beliebig GA1/locker keine Paddles/kein Kraul ganze Lage",
+       "reps": "150 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": "beliebig GA1/locker keine Paddles/kein Kraul ganze Lage · 3–4 ×"
+      },
+      {
+       "name": "15m Sprint + locker",
+       "category": "wasser",
+       "description": "15m Sprint + locker",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 8,
+       "note": "4–8 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–300 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

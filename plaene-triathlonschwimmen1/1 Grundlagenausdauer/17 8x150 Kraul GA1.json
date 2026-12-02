@@ -1,0 +1,90 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "GA1 17 · 8×150 Kraul GA1",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Grundlagenausdauer: längere Serien im ruhigen, gleichmäßigen Tempo. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "GA1 17",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "25m Kraul ohne Atmen / 25m locker / 50m \"Abklatsc…",
+       "category": "wasser",
+       "description": "25m Kraul ohne Atmen / 25m locker / 50m \"Abklatschen”",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 8,
+       "note": "25m Kraul ohne Atmen / 25m locker / 50m \"Abklatschen”"
+      },
+      {
+       "name": "25m Kraul zügig 75m beliebig locker",
+       "category": "wasser",
+       "description": "25m Kraul zügig 75m beliebig locker",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 2,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA1",
+       "category": "wasser",
+       "description": "Kraul GA1",
+       "reps": "150 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Kraul PB oder Kraul/Rücken",
+       "category": "wasser",
+       "description": "Kraul PB oder Kraul/Rücken",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": "6–8 ×"
+      },
+      {
+       "name": "15m Kraul Sprint + locker",
+       "category": "wasser",
+       "description": "15m Kraul Sprint + locker",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 6,
+       "note": "4–6 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

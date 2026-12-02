@@ -1,0 +1,80 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Sprint 08 · 12×100 50m Kraul zügig 50m l…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Schnelligkeit: kurze Sprints und zügige Abschnitte mit langen Pausen. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Sprint 08",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Kraul technische Übung / 25m Kraul Sprint + l…",
+       "category": "wasser",
+       "description": "50m Kraul technische Übung / 25m Kraul Sprint + locker",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 8,
+       "note": "50m Kraul technische Übung / 25m Kraul Sprint + locker · P 15''-20''"
+      },
+      {
+       "name": "50m Kraul zügig 50m locker 1'45'' / 2x100m Kraul…",
+       "category": "wasser",
+       "description": "50m Kraul zügig 50m locker 1'45'' / 2x100m Kraul GA1 1'35'' / 100m Rücken locker 2'",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 1:45",
+       "sets": 12,
+       "note": "50m Kraul zügig 50m locker 1'45'' / 2x100m Kraul GA1 1'35'' / 100m Rücken locke…"
+      },
+      {
+       "name": "Kraul PB jeder 3. zügig",
+       "category": "wasser",
+       "description": "Kraul PB jeder 3. zügig",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": ""
+      },
+      {
+       "name": "Flossen Beine, bei jedem 3. die ersten 15m Sprint…",
+       "category": "wasser",
+       "description": "Flossen Beine, bei jedem 3. die ersten 15m Sprint (Beine)",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "Sprint",
+       "sets": 12,
+       "note": "Flossen Beine, bei jedem 3. die ersten 15m Sprint (Beine) · 8–12 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–300 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

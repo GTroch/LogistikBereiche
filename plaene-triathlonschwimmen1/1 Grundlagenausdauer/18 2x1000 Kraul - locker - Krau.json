@@ -1,0 +1,70 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "GA1 18 · 2×1000 Kraul / locker / Krau…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Grundlagenausdauer: längere Serien im ruhigen, gleichmäßigen Tempo. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "GA1 18",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul tech. Übung / 50m Kraul langer Zug",
+       "category": "wasser",
+       "description": "Kraul tech. Übung / 50m Kraul langer Zug",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 7,
+       "note": "P 15''-20''"
+      },
+      {
+       "name": "Kraul (2'40'') / locker / Kraul (1'12'') / locker",
+       "category": "wasser",
+       "description": "Kraul (2'40'') / locker / Kraul (1'12'') / locker",
+       "reps": "1000 m",
+       "rest": 0,
+       "load": "GA1 / GA1/2",
+       "sets": 2,
+       "note": "Runde: 3×200 + 50 + 3×100 + 50 · Abg./P: 3' / 1'45''"
+      },
+      {
+       "name": "beliebig GA1 kein Kraul/PD",
+       "category": "wasser",
+       "description": "beliebig GA1 kein Kraul/PD",
+       "reps": "400–600 m",
+       "rest": 0,
+       "load": "",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

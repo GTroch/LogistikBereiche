@@ -1,0 +1,110 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Technik 08 · 16×50 Kraul PD/PB 6-3er Zug…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Technik: Technikübungen, Zugzahl, Atmung und Wassergefühl. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Technik 08",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "bel. technische Übungen / 25m zügig 25m locker…",
+       "category": "wasser",
+       "description": "bel. technische Übungen / 25m zügig 25m locker / 25m Wasserballkraul + 25m locker",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 6,
+       "note": "bel. technische Übungen / 25m zügig 25m locker / 25m Wasserballkraul + 25m lock…"
+      },
+      {
+       "name": "Kraul 2'05''",
+       "category": "wasser",
+       "description": "Kraul 2'05''",
+       "reps": "150 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 2:25",
+       "sets": 3,
+       "note": ""
+      },
+      {
+       "name": "Kraul 1'15''",
+       "category": "wasser",
+       "description": "Kraul 1'15''",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA1/2 · Abg. 1:45",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "locker",
+       "category": "wasser",
+       "description": "locker",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul 2'40''",
+       "category": "wasser",
+       "description": "Kraul 2'40''",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 3:00",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "locker",
+       "category": "wasser",
+       "description": "locker",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul PD/PB 35'' 6-3er Zug je 50m",
+       "category": "wasser",
+       "description": "Kraul PD/PB 35'' 6-3er Zug je 50m",
+       "reps": "50 m",
+       "rest": 50,
+       "load": "GA1",
+       "sets": 16,
+       "note": "8–16 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–300 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

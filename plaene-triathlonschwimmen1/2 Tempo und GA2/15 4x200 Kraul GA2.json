@@ -1,0 +1,100 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Tempo 15 · 4×200 Kraul GA2",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Tempo: Serien im Bereich GA2 mit Abgangszeiten. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Tempo 15",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "25m Kraul ohne Atmen / 25m locker / 50m bel. tech…",
+       "category": "wasser",
+       "description": "25m Kraul ohne Atmen / 25m locker / 50m bel. tech. Übung / 50m \"Abklatschen”",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 12,
+       "note": "25m Kraul ohne Atmen / 25m locker / 50m bel. tech. Übung / 50m \"Abklatschen”"
+      },
+      {
+       "name": "25m Kraul zügig 75m beliebig locker",
+       "category": "wasser",
+       "description": "25m Kraul zügig 75m beliebig locker",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 2,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2",
+       "category": "wasser",
+       "description": "Kraul GA2",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "GA2 · Abg. 3:30",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "bel. locker",
+       "category": "wasser",
+       "description": "bel. locker",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "bel. GA1 keine Paddles",
+       "category": "wasser",
+       "description": "bel. GA1 keine Paddles",
+       "reps": "1000 m",
+       "rest": 0,
+       "load": "",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul PD/PD 8-5er Zug",
+       "category": "wasser",
+       "description": "Kraul PD/PD 8-5er Zug",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": "8–12 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

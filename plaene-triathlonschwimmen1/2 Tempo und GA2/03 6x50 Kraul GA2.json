@@ -1,0 +1,120 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Tempo 03 · 6×50 Kraul GA2",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Tempo: Serien im Bereich GA2 mit Abgangszeiten. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Tempo 03",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul techn. Übung / langer Zug",
+       "category": "wasser",
+       "description": "Kraul techn. Übung / langer Zug",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 8,
+       "note": "P 15''-20''"
+      },
+      {
+       "name": "25m Sprint 75m locker",
+       "category": "wasser",
+       "description": "25m Sprint 75m locker",
+       "reps": "100 m",
+       "rest": 2,
+       "load": "",
+       "sets": 2,
+       "note": ""
+      },
+      {
+       "name": "bel. locker",
+       "category": "wasser",
+       "description": "bel. locker",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul",
+       "category": "wasser",
+       "description": "Kraul",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "bel. locker",
+       "category": "wasser",
+       "description": "bel. locker",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2 nebeneinander (WK-ler sind hier fertig)",
+       "category": "wasser",
+       "description": "Kraul GA2 nebeneinander (WK-ler sind hier fertig)",
+       "reps": "50 m",
+       "rest": 40,
+       "load": "GA2",
+       "sets": 3,
+       "note": "2–3 ×"
+      },
+      {
+       "name": "bel. GA1",
+       "category": "wasser",
+       "description": "bel. GA1",
+       "reps": "150 m",
+       "rest": 0,
+       "load": "",
+       "sets": 6,
+       "note": "3–6 ×"
+      },
+      {
+       "name": "Kraul GA2",
+       "category": "wasser",
+       "description": "Kraul GA2",
+       "reps": "50 m",
+       "rest": 40,
+       "load": "GA2",
+       "sets": 6,
+       "note": "2–6 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

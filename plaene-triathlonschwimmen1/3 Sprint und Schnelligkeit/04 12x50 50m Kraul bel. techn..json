@@ -1,0 +1,155 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Sprint 04 · 12×50 50m Kraul bel. techn.…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Schnelligkeit: kurze Sprints und zügige Abschnitte mit langen Pausen. Zwei Varianten (z. B. für unterschiedliche Leistungsgruppen): Gruppe 1, Gruppe 2 – nur die passende Einheit schwimmen. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Sprint 04 · Gruppe 1",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Kraul bel. techn. Übung / 50m Kraul wenig/vie…",
+       "category": "wasser",
+       "description": "50m Kraul bel. techn. Übung / 50m Kraul wenig/viel Züge i.W. je 25m 50m Kraul zügig",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 12,
+       "note": "50m Kraul bel. techn. Übung / 50m Kraul wenig/viel Züge i.W. je 25m 50m Kraul z…"
+      },
+      {
+       "name": "Lagenbeine 25m Wechsel",
+       "category": "wasser",
+       "description": "Lagenbeine 25m Wechsel",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul mit PB",
+       "category": "wasser",
+       "description": "Kraul mit PB",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Lagen 25m Wechsel",
+       "category": "wasser",
+       "description": "Lagen 25m Wechsel",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 6,
+       "note": "P 15-20''"
+      },
+      {
+       "name": "15m Beinesprint + locker",
+       "category": "wasser",
+       "description": "15m Beinesprint + locker",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "Sprint",
+       "sets": 6,
+       "note": "4–6 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Sprint 04 · Gruppe 2",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Kraul bel. techn. Übung / 50m Kraul wenig/vie…",
+       "category": "wasser",
+       "description": "50m Kraul bel. techn. Übung / 50m Kraul wenig/viel Züge i.W. je 25m 50m Kraul zügig",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 12,
+       "note": "50m Kraul bel. techn. Übung / 50m Kraul wenig/viel Züge i.W. je 25m 50m Kraul z…"
+      },
+      {
+       "name": "Lagenbeine 25m Wechsel",
+       "category": "wasser",
+       "description": "Lagenbeine 25m Wechsel",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul mit PB",
+       "category": "wasser",
+       "description": "Kraul mit PB",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Lagen 25m Wechsel",
+       "category": "wasser",
+       "description": "Lagen 25m Wechsel",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 6,
+       "note": "P 15-20''"
+      },
+      {
+       "name": "15m Beinesprint + locker",
+       "category": "wasser",
+       "description": "15m Beinesprint + locker",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "Sprint",
+       "sets": 6,
+       "note": "4–6 ×"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

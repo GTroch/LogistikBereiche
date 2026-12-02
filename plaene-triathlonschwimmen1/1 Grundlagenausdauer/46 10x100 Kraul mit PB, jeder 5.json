@@ -1,0 +1,130 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "GA1 46 · 10×100 Kraul mit PB, jeder 5…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Grundlagenausdauer: längere Serien im ruhigen, gleichmäßigen Tempo. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "GA1 46",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200–500 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Kraul technische Übungen / 50m Kraul \"Abklats…",
+       "category": "wasser",
+       "description": "50m Kraul technische Übungen / 50m Kraul \"Abklatschen\" / 50m 25m zügig ohne Atmen + locker",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 12,
+       "note": "50m Kraul technische Übungen / 50m Kraul \"Abklatschen\" / 50m 25m zügig ohne Atm…"
+      },
+      {
+       "name": "Kraul 4'",
+       "category": "wasser",
+       "description": "Kraul 4'",
+       "reps": "300 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 4:30",
+       "sets": 3,
+       "note": ""
+      },
+      {
+       "name": "25m WG + 25m beliebig",
+       "category": "wasser",
+       "description": "25m WG + 25m beliebig",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 4:30",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul 2'",
+       "category": "wasser",
+       "description": "Kraul 2'",
+       "reps": "150 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 2:20",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "25m WG + 25m beliebig",
+       "category": "wasser",
+       "description": "25m WG + 25m beliebig",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 2:20",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "beliebig Arme/Beine im 50m Wechsel",
+       "category": "wasser",
+       "description": "beliebig Arme/Beine im 50m Wechsel",
+       "reps": "500 m",
+       "rest": 0,
+       "load": "GA1",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul (mit PB) 1:20'', jeder 5. bel. locker",
+       "category": "wasser",
+       "description": "Kraul (mit PB) 1:20'', jeder 5. bel. locker",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 1:35",
+       "sets": 10,
+       "note": ""
+      },
+      {
+       "name": "Kraul mit PB/PD 1'15''",
+       "category": "wasser",
+       "description": "Kraul mit PB/PD 1'15''",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 1:35",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul mit PB/PD 35''",
+       "category": "wasser",
+       "description": "Kraul mit PB/PD 35''",
+       "reps": "50 m",
+       "rest": 50,
+       "load": "GA1",
+       "sets": 12,
+       "note": "8–12 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–300 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

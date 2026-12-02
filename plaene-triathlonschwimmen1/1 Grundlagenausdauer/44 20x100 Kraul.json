@@ -1,0 +1,50 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "GA1 44 · 20×100 Kraul",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Grundlagenausdauer: längere Serien im ruhigen, gleichmäßigen Tempo. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "GA1 44",
+     "exercises": [
+      {
+       "name": "Kraul",
+       "category": "wasser",
+       "description": "Kraul",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "Abg. 1:30",
+       "sets": 20,
+       "note": "1.–20. von 60"
+      },
+      {
+       "name": "Kraul",
+       "category": "wasser",
+       "description": "Kraul",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "Abg. 1:30",
+       "sets": 20,
+       "note": "21.–40. von 60"
+      },
+      {
+       "name": "Kraul",
+       "category": "wasser",
+       "description": "Kraul",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "Abg. 1:30",
+       "sets": 20,
+       "note": "41.–60. von 60"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

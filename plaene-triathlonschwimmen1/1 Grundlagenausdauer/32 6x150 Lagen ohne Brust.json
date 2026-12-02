@@ -1,0 +1,100 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "GA1 32 · 6×150 Lagen ohne Brust",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Grundlagenausdauer: längere Serien im ruhigen, gleichmäßigen Tempo. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "GA1 32",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Kraul \"Abklatschen\" / 50m Kraul wenig/viel Zü…",
+       "category": "wasser",
+       "description": "50m Kraul \"Abklatschen\" / 50m Kraul wenig/viel Züge i.W. je 25m 50m Kraul langer Zug",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 12,
+       "note": "50m Kraul \"Abklatschen\" / 50m Kraul wenig/viel Züge i.W. je 25m 50m Kraul lange…"
+      },
+      {
+       "name": "Lagen ohne Brust",
+       "category": "wasser",
+       "description": "Lagen ohne Brust",
+       "reps": "150 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 2:40",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "Kraul mit PB",
+       "category": "wasser",
+       "description": "Kraul mit PB",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "25m Kraulbeine auf der linken Seite / 25m Kraulbe…",
+       "category": "wasser",
+       "description": "25m Kraulbeine auf der linken Seite / 25m Kraulbeine auf der rechten Seite / 50m Rückenbeine",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 3,
+       "note": "25m Kraulbeine auf der linken Seite / 25m Kraulbeine auf der rechten Seite / 50…"
+      },
+      {
+       "name": "Kraul mit PB",
+       "category": "wasser",
+       "description": "Kraul mit PB",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul PD/PB 25m zügig 25m locker",
+       "category": "wasser",
+       "description": "Kraul PD/PB 25m zügig 25m locker",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1/2",
+       "sets": 12,
+       "note": "6–12 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

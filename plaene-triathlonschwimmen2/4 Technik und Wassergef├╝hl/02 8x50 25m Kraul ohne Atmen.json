@@ -1,0 +1,110 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Technik 02 · 8×50 25m Kraul ohne Atmen…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Technik: Technikübungen, Zugzahl, Atmung und Wassergefühl. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Technik 02",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "25m Kraul ohne Atmen +15-25m WG / 25m Kraul Absch…",
+       "category": "wasser",
+       "description": "25m Kraul ohne Atmen +15-25m WG / 25m Kraul Abschlag 25m \"normal\"",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 8,
+       "note": "25m Kraul ohne Atmen +15-25m WG / 25m Kraul Abschlag 25m \"normal\""
+      },
+      {
+       "name": "25m Sprint mit GUMMI + locker / 50m bel. techn. Ü…",
+       "category": "wasser",
+       "description": "25m Sprint mit GUMMI + locker / 50m bel. techn. Übung oder locker",
+       "reps": "50 m",
+       "rest": 25,
+       "load": "Sprint",
+       "sets": 4,
+       "note": "25m Sprint mit GUMMI + locker / 50m bel. techn. Übung oder locker"
+      },
+      {
+       "name": "Kraul mit GUMMI (PB) / jeder 5,6 \"normal\"",
+       "category": "wasser",
+       "description": "Kraul mit GUMMI (PB) / jeder 5,6 \"normal\"",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "GA1/2",
+       "sets": 12,
+       "note": ""
+      },
+      {
+       "name": "Rücken/Delphin Abschlag 50m Wechsel",
+       "category": "wasser",
+       "description": "Rücken/Delphin Abschlag 50m Wechsel",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Lagen 25m Wechsel",
+       "category": "wasser",
+       "description": "Lagen 25m Wechsel",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": "P 15-20''"
+      },
+      {
+       "name": "Kraul GA1 mit PB",
+       "category": "wasser",
+       "description": "Kraul GA1 mit PB",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": "P 15-20''"
+      },
+      {
+       "name": "15m Kraulbeine Sprint + locker",
+       "category": "wasser",
+       "description": "15m Kraulbeine Sprint + locker",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "Sprint",
+       "sets": 4,
+       "note": "2–4 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

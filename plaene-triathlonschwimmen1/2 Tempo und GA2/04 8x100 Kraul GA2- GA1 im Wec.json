@@ -1,0 +1,165 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Tempo 04 · 8×100 Kraul GA2- GA1 im Wec…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Tempo: Serien im Bereich GA2 mit Abgangszeiten. Zwei Varianten (z. B. für unterschiedliche Leistungsgruppen): Gruppe 1, Gruppe 2 – nur die passende Einheit schwimmen. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Tempo 04 · Gruppe 1",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m bel. Technik / 25m Wasserballkraul + locker",
+       "category": "wasser",
+       "description": "50m bel. Technik / 25m Wasserballkraul + locker",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "25m zügig ohne Atmen + 75m locker",
+       "category": "wasser",
+       "description": "25m zügig ohne Atmen + 75m locker",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "Abg. 2:00",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2 1'08''-1'10'' GA1 1'20'' im Wechsel",
+       "category": "wasser",
+       "description": "Kraul GA2 1'08''-1'10'' GA1 1'20'' im Wechsel",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA2 GA1 · Abg. 2:00",
+       "sets": 8,
+       "note": "P 2' / 1'45''"
+      },
+      {
+       "name": "Kraul oder Kraul/Rücken GA1",
+       "category": "wasser",
+       "description": "Kraul oder Kraul/Rücken GA1",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "bel. GA1",
+       "category": "wasser",
+       "description": "bel. GA1",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": "P 10-15''"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Tempo 04 · Gruppe 2",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m bel. Technik / 25m Wasserballkraul + locker",
+       "category": "wasser",
+       "description": "50m bel. Technik / 25m Wasserballkraul + locker",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "25m zügig ohne Atmen + 75m locker",
+       "category": "wasser",
+       "description": "25m zügig ohne Atmen + 75m locker",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "Abg. 2:00",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2 1'15'' GA1 1'25'' im Wechsel",
+       "category": "wasser",
+       "description": "Kraul GA2 1'15'' GA1 1'25'' im Wechsel",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA2 GA1 · Abg. 2:00",
+       "sets": 8,
+       "note": "P 2' / 1'45''"
+      },
+      {
+       "name": "Kraul oder Kraul/Rücken GA1",
+       "category": "wasser",
+       "description": "Kraul oder Kraul/Rücken GA1",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "bel. GA1",
+       "category": "wasser",
+       "description": "bel. GA1",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": "P 10-15''"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

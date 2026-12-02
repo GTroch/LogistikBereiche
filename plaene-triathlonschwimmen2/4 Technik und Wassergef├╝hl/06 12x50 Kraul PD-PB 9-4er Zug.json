@@ -1,0 +1,90 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Technik 06 · 12×50 Kraul PD/PB 9-4er Zug…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Technik: Technikübungen, Zugzahl, Atmung und Wassergefühl. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Technik 06",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Delphin 50m Delphin techn. Übung",
+       "category": "wasser",
+       "description": "50m Delphin 50m Delphin techn. Übung",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "25m Delphin zügig 50m Rücken 25m Delphin",
+       "category": "wasser",
+       "description": "25m Delphin zügig 50m Rücken 25m Delphin",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul mit PB",
+       "category": "wasser",
+       "description": "Kraul mit PB",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Kraul PD/PB 9-4er Zug je 50m",
+       "category": "wasser",
+       "description": "Kraul PD/PB 9-4er Zug je 50m",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": "2×6×50 m"
+      },
+      {
+       "name": "Flossenbeine",
+       "category": "wasser",
+       "description": "Flossenbeine",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": "6–12 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

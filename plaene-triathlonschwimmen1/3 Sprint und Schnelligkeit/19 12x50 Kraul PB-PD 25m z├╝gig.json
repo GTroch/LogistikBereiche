@@ -1,0 +1,120 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Sprint 19 · 12×50 Kraul PB/PD 25m zügig…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Schnelligkeit: kurze Sprints und zügige Abschnitte mit langen Pausen. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Sprint 19",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200–500 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Kraul technische Übungen / 50m ganze Lage mgl…",
+       "category": "wasser",
+       "description": "50m Kraul technische Übungen / 50m ganze Lage mgl. wenig Züge / 50m ganze Lage mgl. viele Züge / 50m \"normal\"",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 12,
+       "note": "50m Kraul technische Übungen / 50m ganze Lage mgl. wenig Züge / 50m ganze Lage…"
+      },
+      {
+       "name": "Zu zweit nebeneinander 20m Sprint + locker",
+       "category": "wasser",
+       "description": "Zu zweit nebeneinander 20m Sprint + locker",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "Sprint",
+       "sets": 5,
+       "note": ""
+      },
+      {
+       "name": "Kraul/Rücken",
+       "category": "wasser",
+       "description": "Kraul/Rücken",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "20m Sprint Delphin + locker",
+       "category": "wasser",
+       "description": "20m Sprint Delphin + locker",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "Sprint",
+       "sets": 5,
+       "note": ""
+      },
+      {
+       "name": "Kraul/Rücken oder Kraul PB",
+       "category": "wasser",
+       "description": "Kraul/Rücken oder Kraul PB",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "Beine/Arme i.W.",
+       "category": "wasser",
+       "description": "Beine/Arme i.W.",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": ""
+      },
+      {
+       "name": "Beliebig GA1 kein Kraul ganze Lage",
+       "category": "wasser",
+       "description": "Beliebig GA1 kein Kraul ganze Lage",
+       "reps": "150 m",
+       "rest": 20,
+       "load": "",
+       "sets": 8,
+       "note": "4–8 ×"
+      },
+      {
+       "name": "Kraul PB/PD 25m zügig 25m locker / 50m \"normal\"",
+       "category": "wasser",
+       "description": "Kraul PB/PD 25m zügig 25m locker / 50m \"normal\"",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 12,
+       "note": "6–12 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

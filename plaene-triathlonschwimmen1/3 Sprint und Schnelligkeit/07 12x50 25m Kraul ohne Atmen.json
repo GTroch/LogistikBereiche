@@ -1,0 +1,80 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Sprint 07 · 12×50 25m Kraul ohne Atmen…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Schnelligkeit: kurze Sprints und zügige Abschnitte mit langen Pausen. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Sprint 07",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "25m Kraul ohne Atmen 25m locker / 50m Kraul techn…",
+       "category": "wasser",
+       "description": "25m Kraul ohne Atmen 25m locker / 50m Kraul technische Übung / 25m Kraul Sprint + locker / 50m Kraul technische Übung",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 12,
+       "note": "25m Kraul ohne Atmen 25m locker / 50m Kraul technische Übung / 25m Kraul Sprint…"
+      },
+      {
+       "name": "Kraul, jeder 4. Rücken \"locker\"",
+       "category": "wasser",
+       "description": "Kraul, jeder 4. Rücken \"locker\"",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": ""
+      },
+      {
+       "name": "Kraul PB jeder 4. zügig",
+       "category": "wasser",
+       "description": "Kraul PB jeder 4. zügig",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 12,
+       "note": ""
+      },
+      {
+       "name": "Flossen Beine 15m Sprint + normal / 50m Beine",
+       "category": "wasser",
+       "description": "Flossen Beine 15m Sprint + normal / 50m Beine",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "Sprint",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–300 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

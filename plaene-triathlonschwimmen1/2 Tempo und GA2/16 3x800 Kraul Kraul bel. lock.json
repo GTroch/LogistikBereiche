@@ -1,0 +1,80 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Tempo 16 · 3×800 Kraul Kraul bel. lock…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Tempo: Serien im Bereich GA2 mit Abgangszeiten. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Tempo 16",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Lagen tech. Übung/ganze Lage i.W.",
+       "category": "wasser",
+       "description": "Lagen tech. Übung/ganze Lage i.W.",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Kraul 25m ohne Atmen zügig 25m locker",
+       "category": "wasser",
+       "description": "Kraul 25m ohne Atmen zügig 25m locker",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 2,
+       "note": ""
+      },
+      {
+       "name": "Kraul Kraul bel. locker",
+       "category": "wasser",
+       "description": "Kraul Kraul bel. locker",
+       "reps": "800 m",
+       "rest": 0,
+       "load": "GA1 GA2",
+       "sets": 3,
+       "note": "Runde: 500 + 5×50 + 50 · Abg./P: 60'' / 60''"
+      },
+      {
+       "name": "bel. GA1",
+       "category": "wasser",
+       "description": "bel. GA1",
+       "reps": "300–500 m",
+       "rest": 0,
+       "load": "",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–400 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

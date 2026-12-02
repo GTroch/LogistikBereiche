@@ -1,0 +1,100 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "GA1 12 · 9×100 Lagen 25m Wechsel",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Grundlagenausdauer: längere Serien im ruhigen, gleichmäßigen Tempo. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "GA1 12",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "50m Kraul \"Abklatschen\" 25m Kraul mgl. wenig Züge…",
+       "category": "wasser",
+       "description": "50m Kraul \"Abklatschen\" 25m Kraul mgl. wenig Züge, 25m m. viel",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": "50m Kraul \"Abklatschen\" 25m Kraul mgl. wenig Züge, 25m m. viel"
+      },
+      {
+       "name": "Kraul",
+       "category": "wasser",
+       "description": "Kraul",
+       "reps": "150 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 3,
+       "note": ""
+      },
+      {
+       "name": "locker",
+       "category": "wasser",
+       "description": "locker",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul mit PB",
+       "category": "wasser",
+       "description": "Kraul mit PB",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 5,
+       "note": ""
+      },
+      {
+       "name": "Kraulbeine",
+       "category": "wasser",
+       "description": "Kraulbeine",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "Lagen 25m Wechsel",
+       "category": "wasser",
+       "description": "Lagen 25m Wechsel",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 9,
+       "note": "6–9 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–400 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

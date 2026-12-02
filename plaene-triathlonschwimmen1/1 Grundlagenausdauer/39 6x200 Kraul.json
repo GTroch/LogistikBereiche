@@ -1,0 +1,120 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "GA1 39 · 6×200 Kraul",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Grundlagenausdauer: längere Serien im ruhigen, gleichmäßigen Tempo. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "GA1 39",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200–500 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul technische Übungen / langer Zug",
+       "category": "wasser",
+       "description": "Kraul technische Übungen / langer Zug",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Kraul 2'40''",
+       "category": "wasser",
+       "description": "Kraul 2'40''",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 3:00",
+       "sets": 6,
+       "note": ""
+      },
+      {
+       "name": "1xbel. Technik 1x15m Sprint + locker",
+       "category": "wasser",
+       "description": "1xbel. Technik 1x15m Sprint + locker",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "",
+       "sets": 2,
+       "note": ""
+      },
+      {
+       "name": "Kraul 2'",
+       "category": "wasser",
+       "description": "Kraul 2'",
+       "reps": "150 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 2:20",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "1xbel. Technik 1x15m Sprint + locker",
+       "category": "wasser",
+       "description": "1xbel. Technik 1x15m Sprint + locker",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "",
+       "sets": 2,
+       "note": ""
+      },
+      {
+       "name": "Kraul PB (PD) 1'20''",
+       "category": "wasser",
+       "description": "Kraul PB (PD) 1'20''",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 1:35",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "1xbel. Technik 1x15m Sprint + locker",
+       "category": "wasser",
+       "description": "1xbel. Technik 1x15m Sprint + locker",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "",
+       "sets": 2,
+       "note": ""
+      },
+      {
+       "name": "bel. GA1",
+       "category": "wasser",
+       "description": "bel. GA1",
+       "reps": "400–600 m",
+       "rest": 0,
+       "load": "GA1",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–300 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

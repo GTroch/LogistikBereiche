@@ -1,0 +1,90 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Tempo 01 · 4×100 zügig locker",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Tempo: Serien im Bereich GA2 mit Abgangszeiten. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Tempo 01",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "25m Kraul ohne Atmen / 25m locker / 50m bel. tech…",
+       "category": "wasser",
+       "description": "25m Kraul ohne Atmen / 25m locker / 50m bel. tech. Übung",
+       "reps": "50 m",
+       "rest": 15,
+       "load": "",
+       "sets": 12,
+       "note": "25m Kraul ohne Atmen / 25m locker / 50m bel. tech. Übung"
+      },
+      {
+       "name": "25m Delphin 75m Kraul / Kraul/Rücken i.W.",
+       "category": "wasser",
+       "description": "25m Delphin 75m Kraul / Kraul/Rücken i.W.",
+       "reps": "100 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 9,
+       "note": ""
+      },
+      {
+       "name": "50m Delphin 50m locker",
+       "category": "wasser",
+       "description": "50m Delphin 50m locker",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA1",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "bel. Beine und Arme im Wechsel je 2x",
+       "category": "wasser",
+       "description": "bel. Beine und Arme im Wechsel je 2x",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "zügig locker",
+       "category": "wasser",
+       "description": "zügig locker",
+       "reps": "100 m",
+       "rest": 0,
+       "load": "GA2 / GA1",
+       "sets": 4,
+       "note": "Runde: 50 + 50"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

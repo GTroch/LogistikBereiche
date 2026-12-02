@@ -1,0 +1,240 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Tempo 02 · 6×50 Kraul GA2 / Wettkämpf…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Tempo: Serien im Bereich GA2 mit Abgangszeiten. 3 Varianten: Gruppe 1, Bahn 3, Bahn 1 – nur die passende Einheit schwimmen. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Tempo 02 · Gruppe 1",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge…",
+       "category": "wasser",
+       "description": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge i.W.",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 6,
+       "note": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge i.W. · P 15''-20''"
+      },
+      {
+       "name": "Kraul 2'40'' (Kraul/Rücken für Wettkämpfler am WE)",
+       "category": "wasser",
+       "description": "Kraul 2'40'' (Kraul/Rücken für Wettkämpfler am WE)",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "GA1 · Abg. 3:00",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2 33'' / (Wettkämpfler jeden 2. Rücken lo…",
+       "category": "wasser",
+       "description": "Kraul GA2 33'' / (Wettkämpfler jeden 2. Rücken locker) – Wettkämpfler: 2x100m 25m Sprint + locker + Ausschwimmen",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "GA2 · Abg. 1:10",
+       "sets": 6,
+       "note": "Kraul GA2 33'' / (Wettkämpfler jeden 2. Rücken locker) · Wettkämpfler: 2x100m 2…"
+      },
+      {
+       "name": "bel. GA1",
+       "category": "wasser",
+       "description": "bel. GA1",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2 33''",
+       "category": "wasser",
+       "description": "Kraul GA2 33''",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "GA2 · Abg. 1:10",
+       "sets": 6,
+       "note": "4–6 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Tempo 02 · Bahn 3",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge…",
+       "category": "wasser",
+       "description": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge i.W.",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 6,
+       "note": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge i.W. · P 15''-20''"
+      },
+      {
+       "name": "Kraul (Kraul/Rücken für Wettkämpfler am WE)",
+       "category": "wasser",
+       "description": "Kraul (Kraul/Rücken für Wettkämpfler am WE)",
+       "reps": "200 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2 33'' / (Wettkämpfler jeden 2. Rücken lo…",
+       "category": "wasser",
+       "description": "Kraul GA2 33'' / (Wettkämpfler jeden 2. Rücken locker) – Wettkämpfler: 2x100m 25m Sprint + locker + Ausschwimmen",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "GA2 · Abg. 1:10",
+       "sets": 6,
+       "note": "Kraul GA2 33'' / (Wettkämpfler jeden 2. Rücken locker) · Wettkämpfler: 2x100m 2…"
+      },
+      {
+       "name": "bel. GA1",
+       "category": "wasser",
+       "description": "bel. GA1",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2",
+       "category": "wasser",
+       "description": "Kraul GA2",
+       "reps": "50 m",
+       "rest": 0,
+       "load": "GA2 · Abg. 1:10",
+       "sets": 6,
+       "note": "4–6 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": "Tempo 02 · Bahn 1",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge…",
+       "category": "wasser",
+       "description": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge i.W.",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 6,
+       "note": "bel. tech. Übung / Kraul 25m viel 25m wenig Züge i.W. · P 15''-20''"
+      },
+      {
+       "name": "Kraul (Kraul/Rücken für Wettkämpfler am WE)",
+       "category": "wasser",
+       "description": "Kraul (Kraul/Rücken für Wettkämpfler am WE)",
+       "reps": "200 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 4,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2 / (Wettkämpfler jeden 2. Rücken locker)",
+       "category": "wasser",
+       "description": "Kraul GA2 / (Wettkämpfler jeden 2. Rücken locker) – Wettkämpfler: 2x100m 25m Sprint + locker + Ausschwimmen",
+       "reps": "50 m",
+       "rest": 35,
+       "load": "GA2",
+       "sets": 6,
+       "note": "Wettkämpfler: 2x100m 25m Sprint + locker + Ausschwimmen"
+      },
+      {
+       "name": "bel. GA1",
+       "category": "wasser",
+       "description": "bel. GA1",
+       "reps": "100 m",
+       "rest": 15,
+       "load": "GA1",
+       "sets": 8,
+       "note": ""
+      },
+      {
+       "name": "Kraul GA2 33''",
+       "category": "wasser",
+       "description": "Kraul GA2 33''",
+       "reps": "50 m",
+       "rest": 35,
+       "load": "GA2",
+       "sets": 6,
+       "note": "4–6 ×"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

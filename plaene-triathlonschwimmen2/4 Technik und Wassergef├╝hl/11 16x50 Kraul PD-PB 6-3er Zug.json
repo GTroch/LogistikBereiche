@@ -1,0 +1,90 @@
+{
+ "format": "avg-plan",
+ "version": 1,
+ "plans": [
+  {
+   "name": "Technik 11 · 16×50 Kraul PD/PB 6-3er Zug…",
+   "sport": "s",
+   "weeks": 0,
+   "deload": 0,
+   "notes": "Schwerpunkt Technik: Technikübungen, Zugzahl, Atmung und Wassergefühl. Abkürzungen: GA1/GA2 Grundlagenausdauer, KA Kraftausdauer, PB Pull-Buoy, PD Paddles, WG Wassergefühl, i.W. im Wechsel, bel. beliebig, WK-ler Wettkämpfer, Zug = Atemrhythmus. „Abg.“ = Abgangszeit (aus der Spalte Pausen, Angaben mit Minuten). Sekundenangaben sind Pausen. Spannen wie „4–6 ×“ stehen im Hinweis, eingetragen ist der obere Wert. Zeiten in „Zeit (Min:Sek)“ eintragen.",
+   "days": [
+    {
+     "name": "Technik 11",
+     "exercises": [
+      {
+       "name": "Einschwimmen beliebig",
+       "category": "wasser",
+       "description": "Einschwimmen beliebig",
+       "reps": "200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Lagen 50m technische Übungen / 50m ganze Lage",
+       "category": "wasser",
+       "description": "Lagen 50m technische Übungen / 50m ganze Lage",
+       "reps": "50 m",
+       "rest": 20,
+       "load": "",
+       "sets": 8,
+       "note": "P 15''-20''"
+      },
+      {
+       "name": "Kraul",
+       "category": "wasser",
+       "description": "Kraul",
+       "reps": "200 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 5,
+       "note": ""
+      },
+      {
+       "name": "Kraul",
+       "category": "wasser",
+       "description": "Kraul",
+       "reps": "150 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 5,
+       "note": ""
+      },
+      {
+       "name": "bel. locker",
+       "category": "wasser",
+       "description": "bel. locker",
+       "reps": "150 m",
+       "rest": 20,
+       "load": "GA1",
+       "sets": 1,
+       "note": ""
+      },
+      {
+       "name": "Kraul PD/PB 6-3er Zug je 50m und dabei jeder 3. \"…",
+       "category": "wasser",
+       "description": "Kraul PD/PB 6-3er Zug je 50m und dabei jeder 3. \"schnell\"",
+       "reps": "50 m",
+       "rest": 30,
+       "load": "GA1/2",
+       "sets": 16,
+       "note": "Kraul PD/PB 6-3er Zug je 50m und dabei jeder 3. \"schnell\" · 12–16 × · P 15''-30…"
+      },
+      {
+       "name": "Ausschwimmen",
+       "category": "wasser",
+       "description": "Ausschwimmen",
+       "reps": "100–200 m",
+       "rest": 0,
+       "load": "locker",
+       "sets": 1,
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
